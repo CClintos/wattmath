@@ -28,7 +28,8 @@ function stationPrice(s) {
 }
 
 async function init() {
-  const res = await fetch("data/stations.json");
+  const basePath = document.body.dataset.basePath || "";
+  const res = await fetch(basePath + "data/stations.json");
   const json = await res.json();
   stations = json.stations;
 
@@ -37,6 +38,12 @@ async function init() {
   setupPresets();
   bindControls();
   renderAll();
+
+  const defaultTab = document.body.dataset.defaultTab;
+  if (defaultTab) {
+    const targetBtn = document.querySelector(`.tab[data-tab="${defaultTab}"]`);
+    if (targetBtn) targetBtn.click();
+  }
 }
 
 function setupTabs() {
