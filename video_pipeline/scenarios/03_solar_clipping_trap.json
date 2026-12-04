@@ -1,0 +1,51 @@
+{
+  "slug": "03_solar_clipping_trap",
+  "title": "The 400W Solar Clipping Trap: EcoFlow DELTA 3 Plus vs Bluetti AC180 vs Jackery 1000 v2",
+  "thumbnail_headline": "SOLAR CLIPPING TRAP",
+  "thumbnail_sub": "400W vs 1,000W MPPT MATH",
+  "calculator_url": "https://cclintos.github.io/wattmath/",
+  "station_ids": [
+    "ecoflow-delta-3-plus",
+    "anker-solix-c1000",
+    "bluetti-ac180",
+    "jackery-explorer-1000-v2"
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "heading": "The Portable Solar Clipping Trap",
+      "subheading": "Why Buying Bigger Solar Panels Can Waste Half Your Money",
+      "narration": "A common mistake when setting up a portable power station for camping or blackouts is buying 600 or 800 watts of solar panels without checking the battery's maximum MPPT solar input. If your panels exceed the station's input cap, the extra watts are completely wasted. Let's compare the real solar input limits across the top one-kilowatt power stations."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Maximum Solar Input Limit (Official MPPT Cap)",
+      "metric": "max_solar_w",
+      "unit": "W",
+      "highlight_max": true,
+      "narration": "Look at the massive spread across these four nearly identical one-kilowatt batteries. EcoFlow DELTA 3 Plus accepts up to 1,000 watts across dual 500-watt solar ports. Anker SOLIX C1000 accepts 600 watts, Bluetti AC180 caps at 500 watts, and Jackery Explorer 1000 v2 caps at 400 watts total across two 200-watt ports."
+    },
+    {
+      "type": "verdict",
+      "heading": "Real Recharge Time With 600W of Portable Solar (75% Real-World Output = 450W)",
+      "bullets": [
+        "EcoFlow DELTA 3 Plus (1,000W cap): accepts full 450W -> ~2.5 sun hours",
+        "Anker SOLIX C1000 (600W cap): accepts full 450W -> ~2.6 sun hours",
+        "Bluetti AC180 (500W cap): accepts full 450W -> ~2.8 sun hours",
+        "Jackery Explorer 1000 v2 (400W cap): CLIPPED at 400W -> wastes 50W+, ~2.9+ sun hours"
+      ],
+      "narration": "In real-world sun, portable panels typically produce about 75 percent of their rated wattage. So 600 watts of panels delivers around 450 real watts. On the EcoFlow DELTA 3 Plus, Anker SOLIX C1000, and Bluetti AC180, all 450 watts go straight into the battery. On the Jackery Explorer 1000 v2, you hit its 400-watt ceiling—and if you step up to 800 watts of panels, both the Jackery and Bluetti clip hard while the EcoFlow keeps climbing."
+    },
+    {
+      "type": "verdict",
+      "heading": "Quick Buying Rule for Solar Campers",
+      "bullets": [
+        "Running 200W-400W solar -> Any of the 4 units works without clipping",
+        "Running 500W-600W solar -> Anker SOLIX C1000 or EcoFlow DELTA 3 Plus",
+        "Running 800W-1,000W fast solar -> EcoFlow DELTA 3 Plus is the clear winner",
+        "Test your exact panel watts & peak sun hours in our free calculator below"
+      ],
+      "narration": "So here is the simple rule: if you only carry a 200-watt or 400-watt folding panel, all four units work fine. If you want fast midday recharging in short winter sun with 600 to 1,000 watts of solar, the EcoFlow DELTA 3 Plus gives you more than double the solar ceiling of the Jackery. Test your exact solar panel wattage and local sun hours in our free interactive calculator linked in the description."
+    }
+  ]
+}

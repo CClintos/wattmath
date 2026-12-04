@@ -1,0 +1,48 @@
+{
+  "slug": "04_cpap_overnight_math",
+  "title": "Best CPAP Battery for 3+ Nights Off-Grid: Humidifier On vs Off (Exact Wh Math)",
+  "thumbnail_headline": "CPAP BATTERY MATH",
+  "thumbnail_sub": "HUMIDIFIER ON vs OFF",
+  "calculator_url": "https://cclintos.github.io/wattmath/",
+  "station_ids": [
+    "ecoflow-river-3-plus",
+    "ecoflow-delta-3-plus",
+    "bluetti-ac180",
+    "jackery-explorer-1000-v2"
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "heading": "CPAP Off-Grid Battery Sizing Math",
+      "subheading": "Why Turning Off One Setting Triples Your Battery Runtime",
+      "narration": "If you camp or prepare for power outages with a CPAP machine, guessing your battery size can leave you waking up at 3 AM with a dead power station. The single biggest factor is not the CPAP motor itself—it is the heated humidifier and heated tubing, plus whether you run on AC or a 12-volt DC converter."
+    },
+    {
+      "type": "verdict",
+      "heading": "Typical 8-Hour Night Energy Draw (Approximate)",
+      "bullets": [
+        "DC Converter + Humidifier OFF (~12W): ~96 Wh per night",
+        "AC Wall Outlet + Humidifier OFF (~22W incl. inverter loss): ~176 Wh per night",
+        "DC Converter + Humidifier ON (~45W): ~360 Wh per night",
+        "AC Wall Outlet + Humidifier & Heated Tube ON (~65W): ~520 Wh per night"
+      ],
+      "narration": "Look at the difference over an 8-hour night. On a 12-volt DC converter with the humidifier switched off, a typical CPAP draws around 12 watts—just 96 watt hours per night. Plugged into a standard AC outlet with the heated humidifier and heated tube turned on, draw jumps to around 65 watts—over 520 watt hours per night. That is more than five times the battery drain."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Battery Capacity Comparison (Official Wh)",
+      "metric": "capacity_wh",
+      "unit": "Wh",
+      "highlight_max": true,
+      "narration": "Here is what that means for real power stations. A compact 286 watt hour unit like the EcoFlow RIVER 3 Plus weighs only 4.7 kilograms and easily covers two full nights on DC with the humidifier off—but won't finish a single night on AC with full heat. Step up to a one-kilowatt unit like the EcoFlow DELTA 3 Plus, Jackery Explorer 1000 v2, or Bluetti AC180, and you get roughly five to nine nights on DC without heat, or about two nights even with the humidifier running."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Carry Weight Comparison (kg)",
+      "metric": "weight_kg",
+      "unit": "kg",
+      "highlight_max": false,
+      "narration": "If you are carrying your CPAP battery into a tent or cabin, weight matters. EcoFlow RIVER 3 Plus is just 4.7 kilograms for short weekend trips. For multi-night comfort or home blackout backup, Jackery Explorer 1000 v2 is the lightest 1-kilowatt option at 10.8 kilograms. Plug your exact sleep hours and humidifier setting into our free CPAP battery calculator linked in the description."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "05_1000wh_vs_2000wh_math",
+  "title": "1,000Wh vs 2,000Wh Power Station: Is Bluetti AC200L Actually Worth 28kg?",
+  "thumbnail_headline": "1,000Wh vs 2,000Wh",
+  "thumbnail_sub": "IS 28kg WORTH IT?",
+  "calculator_url": "https://cclintos.github.io/wattmath/",
+  "station_ids": [
+    "ecoflow-delta-3-plus",
+    "bluetti-ac180",
+    "anker-solix-c1000",
+    "bluetti-ac200l"
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "heading": "1,000Wh vs 2,000Wh Power Stations",
+      "subheading": "EcoFlow DELTA 3 Plus & Bluetti AC180 vs Bluetti AC200L (Exact Spec Math)",
+      "narration": "Every portable power station buyer eventually hits the same fork in the road: buy a 1,000 watt hour unit you can carry with one hand, or spend roughly double for a 2,000 watt hour beast like the Bluetti AC200L. Let's look at the exact capacity, inverter output, solar input, and weight trade-offs."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Stored Energy Capacity (Official Wh)",
+      "metric": "capacity_wh",
+      "unit": "Wh",
+      "highlight_max": true,
+      "narration": "Bluetti AC200L doubles your stored energy to 2,048 watt hours—compared to 1,024 watt hours on the EcoFlow DELTA 3 Plus, 1,056 on the Anker SOLIX C1000, and 1,152 on the Bluetti AC180. That extra kilowatt hour is the difference between surviving one full day of home fridge plus Wi-Fi during a blackout, versus surviving two full days without touching solar."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Continuous AC Inverter Output (Watts)",
+      "metric": "ac_output_w",
+      "unit": "W",
+      "highlight_max": true,
+      "narration": "On continuous AC output, the Bluetti AC200L delivers 2,400 watts continuous, compared to 1,800 watts on the three 1-kilowatt units. That extra 600 watts lets you run high-draw kitchen appliances like a kettle and coffee machine, or heavier power tools, without tripping the inverter."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "The Catch: Carry Weight (kg)",
+      "metric": "weight_kg",
+      "unit": "kg",
+      "highlight_max": false,
+      "narration": "Here is the trade-off nobody warns you about until it arrives at your door: Bluetti AC200L weighs 28.3 kilograms. That is more than double the 12.5-kilogram EcoFlow DELTA 3 Plus. If you move your battery frequently between house, car, and campsite, 28 kilograms gets old fast. If it stays bolted in a van, caravan, or home hallway for blackouts, the 2,048 watt hour capacity and 1,200-watt solar input are well worth it. Compare your exact appliance runtime in our free interactive calculator linked below."
+    }
+  ]
+}

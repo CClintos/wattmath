@@ -1,0 +1,64 @@
+{
+  "slug": "01_1000wh_showdown",
+  "title": "EcoFlow DELTA 3 Plus vs Bluetti AC180 vs Anker SOLIX C1000 vs Jackery 1000 v2 (Exact Spec & Solar Math)",
+  "thumbnail_headline": "1,000Wh SHOWDOWN",
+  "thumbnail_sub": "SOLAR CAP & WEIGHT MATH",
+  "calculator_url": "https://cclintos.github.io/wattmath/",
+  "station_ids": [
+    "ecoflow-delta-3-plus",
+    "bluetti-ac180",
+    "anker-solix-c1000",
+    "jackery-explorer-1000-v2"
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "heading": "1,000Wh Power Station Showdown",
+      "subheading": "EcoFlow DELTA 3 Plus vs Bluetti AC180 vs Anker SOLIX C1000 vs Jackery 1000 v2",
+      "narration": "If you are shopping for a one-kilowatt portable power station, the spec sheets look almost identical on the surface. Every major unit sits right around one thousand watt hours with lithium iron phosphate cells. In this breakdown, we skip the marketing fluff and compare the four numbers that actually change how these units perform off-grid: usable battery capacity, real solar input limits, weight, and cycle life."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Battery Capacity (Official Wh Rating)",
+      "metric": "capacity_wh",
+      "unit": "Wh",
+      "highlight_max": true,
+      "narration": "First up, raw battery capacity. Bluetti AC180 takes the lead at 1,152 watt hours, giving you about twelve percent more stored energy than the EcoFlow DELTA 3 Plus at 1,024 watt hours. Jackery Explorer 1000 v2 sits at 1,070 watt hours, and Anker SOLIX C1000 comes in at 1,056 watt hours. Remember that running AC appliances loses roughly fifteen percent through the inverter, so a 1,024 watt hour battery delivers about 870 usable watt hours."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Maximum Solar Input (MPPT Cap)",
+      "metric": "max_solar_w",
+      "unit": "W",
+      "highlight_max": true,
+      "narration": "Here is the biggest hidden difference between these four units: maximum solar input. EcoFlow DELTA 3 Plus accepts up to 1,000 watts across dual 500-watt solar ports. Anker SOLIX C1000 caps at 600 watts, Bluetti AC180 caps at 500 watts, and Jackery Explorer 1000 v2 caps at 400 watts. If you plan to run 600 to 800 watts of portable solar panels while camping, the Jackery and Bluetti will clip your extra panel power."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Portability & Carry Weight (Lower Is Better)",
+      "metric": "weight_kg",
+      "unit": "kg",
+      "highlight_max": false,
+      "narration": "Next, weight. If you are lifting this in and out of a 4WD or caravan every weekend, weight matters. Jackery Explorer 1000 v2 is the lightest at 10.8 kilograms. EcoFlow DELTA 3 Plus and Anker SOLIX C1000 are nearly tied around 12.5 to 12.9 kilograms. Bluetti AC180 is the heaviest of the four at 16 kilograms, largely because of its larger 1,152 watt hour battery pack."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Rated LiFePO4 Cycle Life",
+      "metric": "cycles",
+      "unit": "cycles",
+      "highlight_max": true,
+      "narration": "All four units use lithium iron phosphate cells, meaning you get roughly eight to ten years of daily cycling. EcoFlow DELTA 3 Plus is rated for 4,000 cycles to 80 percent capacity. Bluetti AC180 is rated for 3,500 plus cycles to 80 percent, Anker SOLIX C1000 is rated for 3,000 cycles to 80 percent, and Jackery is rated for 4,000 cycles to 70 percent capacity."
+    },
+    {
+      "type": "verdict",
+      "heading": "Which One Wins for Your Setup?",
+      "bullets": [
+        "Fastest Solar Recharging -> EcoFlow DELTA 3 Plus (1,000W solar input)",
+        "Most Raw Storage -> Bluetti AC180 (1,152 Wh capacity)",
+        "Lightest to Carry -> Jackery Explorer 1000 v2 (10.8 kg)",
+        "Balanced Mid-Size -> Anker SOLIX C1000 (600W solar, 12.9 kg)"
+      ],
+      "narration": "So which one should you pick? Choose EcoFlow DELTA 3 Plus if fast solar recharging matters most. Pick Bluetti AC180 if you want maximum raw storage and don't mind the 16-kilogram weight. Pick Jackery Explorer 1000 v2 if light carry weight is your priority, or Anker SOLIX C1000 for a balanced middle ground. Use the free interactive runtime and solar calculator linked in the description to test your exact fridge, Starlink, or CPAP load."
+    }
+  ]
+}

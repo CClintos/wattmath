@@ -1,0 +1,51 @@
+{
+  "slug": "02_starlink_fridge_48h",
+  "title": "What Battery Runs Starlink + a 12V Fridge for 48 Hours? (Exact Wh Math)",
+  "thumbnail_headline": "STARLINK + FRIDGE",
+  "thumbnail_sub": "48-HOUR BATTERY MATH",
+  "calculator_url": "https://cclintos.github.io/wattmath/",
+  "station_ids": [
+    "ecoflow-river-3-plus",
+    "ecoflow-delta-3-plus",
+    "bluetti-ac180",
+    "bluetti-ac200l"
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "heading": "Starlink + 12V Fridge for 48 Hours",
+      "subheading": "Exact Watt-Hour Sizing Math (No Guessing)",
+      "narration": "Running Starlink alongside a 12-volt camp fridge is one of the fastest ways to drain a portable power station unexpectedly. Let's run the exact 48-hour watt-hour math so you do not buy a battery that dies on night one."
+    },
+    {
+      "type": "verdict",
+      "heading": "The 48-Hour Energy Budget",
+      "bullets": [
+        "12V Compressor Fridge (45W @ 40% duty): ~18W avg = 432 Wh / day",
+        "Starlink Standard Gen 3 (55W x 8 hrs/day): 440 Wh / day",
+        "Total Daily Need: 872 Wh / day (1,744 Wh for 48 hours)",
+        "With 85% Inverter Efficiency -> Minimum ~2,050 Wh battery (without solar)"
+      ],
+      "narration": "A typical 45-litre 12-volt compressor fridge draws around 45 watts when running, cycling about forty percent of the time, which averages 18 watts or 432 watt hours per day. Add a Standard Gen 3 Starlink running 8 hours a day at 55 watts, and that is another 440 watt hours. Together, that is 872 watt hours per day, or 1,744 watt hours over 48 hours. Factoring in inverter losses, you need roughly 2,050 watt hours of battery capacity if you have zero solar input."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Battery Capacity vs 1,744 Wh 48-Hour Need",
+      "metric": "capacity_wh",
+      "unit": "Wh",
+      "highlight_max": true,
+      "narration": "Here is how four popular stations stack up against that 48-hour load. A compact unit like the 286 watt hour EcoFlow RIVER 3 Plus will not even survive a single day. Mid-size 1,000 watt hour units like the DELTA 3 Plus or Bluetti AC180 cover roughly 24 hours, meaning they require solar top-ups on day two. To survive a full 48 hours with zero sun, you step up to a 2,048 watt hour unit like the Bluetti AC200L."
+    },
+    {
+      "type": "verdict",
+      "heading": "How to Cut Your Battery Cost in Half",
+      "bullets": [
+        "Switch to Starlink Mini (~25W DC) -> saves ~240 Wh/day",
+        "Add a 200W-400W portable solar panel -> lets a 1kWh station run indefinitely",
+        "Run fridge & Starlink Mini on DC 12V/USB-C -> avoids ~15% AC inverter loss",
+        "Test your exact hours in our free calculator linked below"
+      ],
+      "narration": "If you do not want to carry a 28-kilogram two-kilowatt battery, you have two easy fixes: switch to Starlink Mini on DC power to cut daily draw by roughly 240 watt hours, or pair a lighter one-kilowatt station with a 200 to 400 watt solar panel. Plug your own fridge wattage and Starlink hours into our free interactive calculator linked in the description."
+    }
+  ]
+}

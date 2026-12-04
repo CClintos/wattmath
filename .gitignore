@@ -1,0 +1,5 @@
+video_pipeline/.venv/
+video_pipeline/output/
+__pycache__/
+*.pyc
+.DS_Store

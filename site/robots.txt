@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cclintos.github.io/wattmath/sitemap.xml

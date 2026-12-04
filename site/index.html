@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WattMath — Portable Power Station Runtime, Solar &amp; Cost-per-Wh Calculators</title>
+  <meta name="description" content="Free interactive portable power station calculators: exact appliance runtime (with inverter loss), solar recharge &amp; clipping math, Starlink + 12V fridge sizing, CPAP overnight battery math, and Cost-per-Wh comparison across EcoFlow, Bluetti, Anker SOLIX, and Jackery." />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "WattMath Portable Power Station Calculators",
+    "applicationCategory": "UtilityApplication",
+    "operatingSystem": "Any",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "AUD" },
+    "description": "Interactive runtime, solar recharge, CPAP, Starlink + 12V fridge, and cost-per-Wh calculators for LiFePO4 portable power stations."
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">⚡</span>
+        <div>
+          <strong>WattMath</strong>
+          <span class="tagline">Off-Grid Battery &amp; Solar Math</span>
+        </div>
+      </div>
+      <div class="region-switch" role="group" aria-label="Currency and Region">
+        <button class="region-btn active" data-region="AU">AUD (Australia)</button>
+        <button class="region-btn" data-region="US">USD (United States)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Portable Power Station Calculators — Real Math, No Guesswork</h1>
+      <p class="lead">
+        Manufacturer watt-hour ratings ignore AC inverter losses (~15%), compressor duty cycles, and solar MPPT clipping.
+        Use the 5 interactive calculators below to size EcoFlow, Bluetti, Anker SOLIX, and Jackery units accurately.
+      </p>
+      <nav class="tabs" role="tablist" aria-label="Calculators">
+        <button class="tab active" data-tab="runtime" role="tab" aria-selected="true">1. Appliance Runtime</button>
+        <button class="tab" data-tab="solar" role="tab" aria-selected="false">2. Solar Recharge &amp; Clipping</button>
+        <button class="tab" data-tab="starlink" role="tab" aria-selected="false">3. Starlink + 12V Fridge</button>
+        <button class="tab" data-tab="cpap" role="tab" aria-selected="false">4. CPAP Overnight Sizer</button>
+        <button class="tab" data-tab="compare" role="tab" aria-selected="false">5. Cost-per-Wh Matrix</button>
+      </nav>
+    </section>
+
+    <!-- TAB 1: APPLIANCE RUNTIME -->
+    <section id="tab-runtime" class="panel active" role="tabpanel">
+      <div class="panel-grid">
+        <div class="card">
+          <h2>Build Your Load</h2>
+          <p class="muted">Select common gear or enter custom watts. Duty cycle accounts for fridges/heaters that cycle on and off.</p>
+          <div class="preset-row" id="appliance-presets"></div>
+          <div id="load-list" class="load-list"></div>
+          <div class="inline-controls">
+            <label class="field">
+              <span>Output Type</span>
+              <select id="output-mode">
+                <option value="0.85">AC Wall Outlet (~85% inverter efficiency)</option>
+                <option value="0.92">DC 12V / USB-C (~92% DC-DC efficiency)</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Inverter Idle Overhead (W)</span>
+              <input type="number" id="idle-draw" value="15" min="0" max="60" />
+            </label>
+          </div>
+          <div class="summary-strip">
+            <div><span class="label">Effective Continuous Load</span><strong id="total-watts">0 W</strong></div>
+            <div><span class="label">Daily Energy Needed (24h)</span><strong id="daily-wh">0 Wh</strong></div>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Estimated Runtime by Power Station</h2>
+          <p class="muted">Calculated as <code>(Capacity Wh × Efficiency) ÷ (Effective Load W + Idle W)</code>.</p>
+          <div id="runtime-results" class="bar-chart"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: SOLAR RECHARGE & CLIPPING -->
+    <section id="tab-solar" class="panel" role="tabpanel">
+      <div class="panel-grid">
+        <div class="card">
+          <h2>Solar Panel Setup</h2>
+          <label class="field">
+            <span>Total Solar Panel Rating: <strong id="solar-watts-val">400 W</strong></span>
+            <input type="range" id="solar-watts" min="100" max="1400" step="50" value="400" />
+          </label>
+          <label class="field">
+            <span>Real-World Panel Efficiency: <strong id="solar-eff-val">75%</strong></span>
+            <input type="range" id="solar-eff" min="50" max="90" step="5" value="75" />
+            <small class="muted">Portable panels typically deliver 70%–80% of rated watts in real sun due to heat and angle.</small>
+          </label>
+          <label class="field">
+            <span>Peak Sun Hours / Day: <strong id="sun-hours-val">5.0 hrs</strong></span>
+            <input type="range" id="sun-hours" min="2" max="7.5" step="0.5" value="5" />
+            <small class="muted">Australia average: 4.5–6.0 hrs; US average: 4.0–5.5 hrs.</small>
+          </label>
+          <div class="summary-strip">
+            <div><span class="label">Expected Panel Output</span><strong id="real-solar-w">300 W</strong></div>
+            <div><span class="label">Max Daily Harvest (Unclipped)</span><strong id="daily-solar-wh">1,500 Wh</strong></div>
+          </div>
+        </div>
+        <div class="card">
+          <h2>0–100% Recharge Time &amp; MPPT Clipping Check</h2>
+          <p class="muted">Flags models whose solar input cap wastes part of your panels.</p>
+          <div id="solar-results" class="bar-chart"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: STARLINK + 12V FRIDGE -->
+    <section id="tab-starlink" class="panel" role="tabpanel">
+      <div class="panel-grid">
+        <div class="card">
+          <h2>Starlink + 12V Fridge Off-Grid Sizer</h2>
+          <label class="field">
+            <span>Starlink Hardware</span>
+            <select id="sl-model">
+              <option value="25">Starlink Mini (~25W avg DC)</option>
+              <option value="55" selected>Starlink Standard Gen 3 (~55W avg)</option>
+              <option value="75">Starlink Standard w/ Snow Melt / Heavy Load (~75W)</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Starlink Hours Active per Day: <strong id="sl-hours-val">8 hrs</strong></span>
+            <input type="range" id="sl-hours" min="1" max="24" step="1" value="8" />
+          </label>
+          <label class="field">
+            <span>12V Fridge Average Draw (Compressor Duty-Adjusted): <strong id="fridge-w-val">18 W</strong></span>
+            <input type="range" id="fridge-w" min="10" max="45" step="2" value="18" />
+            <small class="muted">A 45L–60L 12V compressor fridge draws ~45W when running (~35%–45% duty cycle = ~16–20W average).</small>
+          </label>
+          <label class="field">
+            <span>Days Off-Grid Without Solar: <strong id="sl-days-val">2 days</strong></span>
+            <input type="range" id="sl-days" min="1" max="4" step="0.5" value="2" />
+          </label>
+          <div class="summary-strip">
+            <div><span class="label">Total Battery Energy Needed</span><strong id="sl-needed-wh">0 Wh</strong></div>
+            <div><span class="label">Minimum Recommended Station</span><strong id="sl-min-wh">0 Wh</strong></div>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Will Each Power Station Survive Your Trip?</h2>
+          <div id="starlink-results" class="bar-chart"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: CPAP OVERNIGHT SIZER -->
+    <section id="tab-cpap" class="panel" role="tabpanel">
+      <div class="panel-grid">
+        <div class="card">
+          <h2>CPAP Overnight Battery Calculator</h2>
+          <label class="field">
+            <span>CPAP Setup Mode</span>
+            <select id="cpap-mode">
+              <option value="12">DC Converter — Humidifier &amp; Heated Tube OFF (~12W)</option>
+              <option value="22" selected>AC Inverter — Humidifier &amp; Heated Tube OFF (~22W incl. loss)</option>
+              <option value="45">DC Converter — Humidifier ON (~45W)</option>
+              <option value="65">AC Inverter — Humidifier + Heated Tube ON (~65W incl. loss)</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Sleep Hours per Night: <strong id="cpap-hours-val">8 hrs</strong></span>
+            <input type="range" id="cpap-hours" min="5" max="11" step="0.5" value="8" />
+          </label>
+          <label class="field">
+            <span>Nights Between Recharges: <strong id="cpap-nights-val">3 nights</strong></span>
+            <input type="range" id="cpap-nights" min="1" max="7" step="1" value="3" />
+          </label>
+          <div class="summary-strip">
+            <div><span class="label">Energy per Night</span><strong id="cpap-night-wh">0 Wh</strong></div>
+            <div><span class="label">Total Needed (w/ 15% Buffer)</span><strong id="cpap-total-wh">0 Wh</strong></div>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Nights of CPAP Runtime per Station</h2>
+          <p class="muted">Tip: Turning off the heated humidifier and using a 12V DC adapter often triples battery runtime.</p>
+          <div id="cpap-results" class="bar-chart"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: COST-PER-WH MATRIX -->
+    <section id="tab-compare" class="panel" role="tabpanel">
+      <div class="card">
+        <h2>Official Specs &amp; Live Cost-per-Wh Comparison</h2>
+        <p class="muted">
+          Street prices fluctuate weekly during sales. Click any price cell below to type in today's sale price and recalculate Cost-per-Wh and Cost-per-Cycle instantly.
+        </p>
+        <div class="table-wrap">
+          <table id="spec-table">
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Capacity</th>
+                <th>AC Output</th>
+                <th>Max Solar</th>
+                <th>Cycle Life</th>
+                <th>Weight</th>
+                <th>Est. Price (<span class="curr-label">AUD</span>)</th>
+                <th>Cost / Wh</th>
+                <th>Check Live Price</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="methodology card">
+      <h2>Methodology &amp; Affiliate Disclosure</h2>
+      <p>
+        <strong>Specs:</strong> Capacity (Wh), AC output (W), maximum solar input (W), cycle life, and weights are taken from official manufacturer datasheets (verified December 2026).
+        <strong>Efficiency Math:</strong> Standard AC runtime calculations apply an 85% usable-capacity factor to account for DC-to-AC inverter conversion and BMS reserve; DC 12V/USB-C outputs apply 92%.
+      </p>
+      <p class="muted">
+        <em>Affiliate Disclosure: WattMath is reader-supported. When you check live prices or buy through links on this site, we may earn an affiliate commission at no extra cost to you. As an Amazon Associate, we earn from qualifying purchases.</em>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© 2026 WattMath — Free Off-Grid Battery &amp; Solar Calculators</span>
+    <span class="muted">Built for AU &amp; US off-grid, 4WD, camping, and home backup sizing</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
