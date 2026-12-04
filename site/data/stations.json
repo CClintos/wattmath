@@ -1,6 +1,6 @@
 {
   "last_verified": "2026-12-04",
-  "note": "Official hardware specs verified from manufacturer datasheets. Prices are editable placeholders—update with live AU/US street prices or let users adjust them in the calculator.",
+  "note": "Official hardware specs verified from manufacturer datasheets. Live Amazon AU affiliate links active (Store ID: wattmath-22).",
   "stations": [
     {
       "id": "ecoflow-river-3-plus",
@@ -19,8 +19,8 @@
       "tier": "Compact / Overnight",
       "est_price_aud": 499,
       "est_price_usd": 299,
-      "affiliate_au": "#REPLACE_WITH_COMMISSION_FACTORY_OR_AMAZON_AU_LINK",
-      "affiliate_us": "#REPLACE_WITH_IMPACT_OR_AMAZON_US_LINK"
+      "affiliate_au": "https://www.amazon.com.au/s?k=EcoFlow+RIVER+3+Plus&tag=wattmath-22",
+      "affiliate_us": "https://www.amazon.com/s?k=EcoFlow+RIVER+3+Plus"
     },
     {
       "id": "ecoflow-delta-3-plus",
@@ -39,8 +39,8 @@
       "tier": "1kWh Mid-Size",
       "est_price_aud": 1499,
       "est_price_usd": 899,
-      "affiliate_au": "#REPLACE_WITH_COMMISSION_FACTORY_OR_AMAZON_AU_LINK",
-      "affiliate_us": "#REPLACE_WITH_IMPACT_OR_AMAZON_US_LINK"
+      "affiliate_au": "https://www.amazon.com.au/s?k=EcoFlow+DELTA+3+Plus&tag=wattmath-22",
+      "affiliate_us": "https://www.amazon.com/s?k=EcoFlow+DELTA+3+Plus"
     },
     {
       "id": "bluetti-ac180",
@@ -59,8 +59,8 @@
       "tier": "1kWh Mid-Size",
       "est_price_aud": 1299,
       "est_price_usd": 699,
-      "affiliate_au": "#REPLACE_WITH_COMMISSION_FACTORY_OR_AMAZON_AU_LINK",
-      "affiliate_us": "#REPLACE_WITH_IMPACT_OR_AMAZON_US_LINK"
+      "affiliate_au": "https://www.amazon.com.au/s?k=BLUETTI+AC180&tag=wattmath-22",
+      "affiliate_us": "https://www.amazon.com/s?k=BLUETTI+AC180"
     },
     {
       "id": "anker-solix-c1000",
@@ -79,8 +79,8 @@
       "tier": "1kWh Mid-Size",
       "est_price_aud": 1399,
       "est_price_usd": 799,
-      "affiliate_au": "#REPLACE_WITH_COMMISSION_FACTORY_OR_AMAZON_AU_LINK",
-      "affiliate_us": "#REPLACE_WITH_IMPACT_OR_AMAZON_US_LINK"
+      "affiliate_au": "https://www.amazon.com.au/s?k=Anker+SOLIX+C1000&tag=wattmath-22",
+      "affiliate_us": "https://www.amazon.com/s?k=Anker+SOLIX+C1000"
     },
     {
       "id": "jackery-explorer-1000-v2",
@@ -99,8 +99,8 @@
       "tier": "1kWh Mid-Size",
       "est_price_aud": 1399,
       "est_price_usd": 799,
-      "affiliate_au": "#REPLACE_WITH_IMPACT_OR_AMAZON_AU_LINK",
-      "affiliate_us": "#REPLACE_WITH_IMPACT_OR_AMAZON_US_LINK"
+      "affiliate_au": "https://www.amazon.com.au/s?k=Jackery+Explorer+1000+v2&tag=wattmath-22",
+      "affiliate_us": "https://www.amazon.com/s?k=Jackery+Explorer+1000+v2"
     },
     {
       "id": "bluetti-ac200l",
@@ -119,8 +119,8 @@
       "tier": "2kWh Home / 4WD Heavy",
       "est_price_aud": 2499,
       "est_price_usd": 1599,
-      "affiliate_au": "#REPLACE_WITH_COMMISSION_FACTORY_OR_AMAZON_AU_LINK",
-      "affiliate_us": "#REPLACE_WITH_IMPACT_OR_AMAZON_US_LINK"
+      "affiliate_au": "https://www.amazon.com.au/s?k=BLUETTI+AC200L&tag=wattmath-22",
+      "affiliate_us": "https://www.amazon.com/s?k=BLUETTI+AC200L"
     }
   ]
 }
