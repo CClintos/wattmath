@@ -1,5 +1,12 @@
 let stations = [];
-let region = "AU";
+let region = (() => {
+  try {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    return tz.startsWith("Australia/") ? "AU" : "US";
+  } catch {
+    return "AU";
+  }
+})();
 
 const PRESETS = [
   { name: "12V Camp Fridge (45L)", watts: 45, duty: 40 },
@@ -60,6 +67,7 @@ function setupTabs() {
 
 function setupRegionSwitch() {
   document.querySelectorAll(".region-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.region === region);
     btn.addEventListener("click", () => {
       document.querySelectorAll(".region-btn").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
@@ -68,6 +76,7 @@ function setupRegionSwitch() {
       renderAll();
     });
   });
+  document.querySelectorAll(".curr-label").forEach(el => el.textContent = region === "AU" ? "AUD" : "USD");
 }
 
 function setupPresets() {
