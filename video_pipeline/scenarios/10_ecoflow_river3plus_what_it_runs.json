@@ -1,0 +1,50 @@
+{
+  "slug": "10_ecoflow_river3plus_what_it_runs",
+  "title": "EcoFlow RIVER 3 Plus (286Wh) Math: What Can It Actually Run Off-Grid?",
+  "thumbnail_headline": "RIVER 3 PLUS",
+  "thumbnail_sub": "286Wh REAL RUNTIME",
+  "calculator_url": "https://cclintos.github.io/wattmath/runtime-calculator/",
+  "station_ids": [
+    "ecoflow-river-3-plus",
+    "ecoflow-delta-3-plus",
+    "jackery-explorer-1000-v2"
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "heading": "EcoFlow RIVER 3 Plus (286Wh): What Can It Actually Run?",
+      "subheading": "Real Runtime Math for Laptops, Starlink Mini, CPAP & Camp Fridges",
+      "narration": "At 4.7 kilograms and 286 watt hours, the EcoFlow RIVER 3 Plus is one of the most popular compact LiFePO4 power stations—with a 600-watt AC inverter and 220-watt solar input. Before you buy one, let's check the exact hours it actually delivers on real gear."
+    },
+    {
+      "type": "verdict",
+      "heading": "Real Runtime on EcoFlow RIVER 3 Plus (286 Wh)",
+      "bullets": [
+        "Usable Capacity: ~243 Wh (AC @ 85%)  |  ~263 Wh (DC / USB-C @ 92%)",
+        "Starlink Mini on DC (~25W): ~10.5 hours (1 full remote workday)",
+        "CPAP on DC, Humidifier OFF (~12W): ~21 hours (2 full nights)",
+        "12V Camp Fridge (~18W avg on DC): ~14 hours (needs solar for multi-day)"
+      ],
+      "narration": "With 286 watt hours of LiFePO4 storage, you get about 263 usable watt hours on DC and USB-C, or 243 watt hours on AC. That translates to roughly 10.5 hours on Starlink Mini, two full nights on a DC CPAP with the humidifier turned off, or about 14 hours on a 12-volt camp fridge. It also works cleanly as an under-desk UPS for a home Wi-Fi router and laptop."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Weight Advantage vs 1,000Wh Stations (kg)",
+      "metric": "weight_kg",
+      "unit": "kg",
+      "highlight_max": false,
+      "narration": "The whole reason to buy the RIVER 3 Plus instead of a one-kilowatt station is carry weight: 4.7 kilograms versus 10.8 kilograms on the Jackery 1000 v2 and 12.5 kilograms on the DELTA 3 Plus. It fits in a daypack or under a car seat."
+    },
+    {
+      "type": "verdict",
+      "heading": "Buy RIVER 3 Plus vs Step Up to 1,000Wh",
+      "bullets": [
+        "Buy RIVER 3 Plus for day trips, under-desk UPS, Starlink Mini, or 1-2 night DC CPAP",
+        "Step up to DELTA 3 Plus (1,024Wh) if running a 12V fridge + Starlink together",
+        "3,000 LiFePO4 cycles to 80% + 220W solar input for quick top-ups",
+        "Test your exact gear in our free runtime calculator linked below"
+      ],
+      "narration": "If you only need day-trip power, an under-desk UPS, or a lightweight two-night DC CPAP backup, the RIVER 3 Plus hits the sweet spot. If you want to run a camp fridge and Starlink together overnight, step up to a one-kilowatt unit. Test your exact gear in our free calculator linked in the description."
+    }
+  ]
+}

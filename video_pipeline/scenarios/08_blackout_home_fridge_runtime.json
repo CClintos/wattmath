@@ -1,0 +1,51 @@
+{
+  "slug": "08_blackout_home_fridge_runtime",
+  "title": "How Long Will a 1,000Wh Power Station Run a Full-Size Fridge in a Blackout?",
+  "thumbnail_headline": "HOME FRIDGE BLACKOUT",
+  "thumbnail_sub": "REAL HOURS MATH",
+  "calculator_url": "https://cclintos.github.io/wattmath/runtime-calculator/",
+  "station_ids": [
+    "ecoflow-delta-3-plus",
+    "bluetti-ac180",
+    "anker-solix-c1000",
+    "bluetti-ac200l"
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "heading": "Running a Full-Size Home Fridge in a Blackout",
+      "subheading": "Real 1,000Wh vs 2,000Wh Runtime Math (Including Inverter Loss)",
+      "narration": "When a storm knocks out the power, the first question every homeowner asks is how long a portable power station will keep a full-size kitchen fridge cold before food spoils. Let's run the real math—not the inflated spec-sheet numbers."
+    },
+    {
+      "type": "verdict",
+      "heading": "What a Modern Full-Size Fridge Actually Draws",
+      "bullets": [
+        "Compressor running draw: ~150W (cycles ON roughly 35% of the time)",
+        "Average continuous fridge draw: ~53W + ~15W AC inverter idle = ~68W total",
+        "Daily energy needed: ~1,630 Wh per 24 hours (varies by room temp)",
+        "Usable energy of a 1,024Wh station at 85% AC efficiency = ~870 Wh"
+      ],
+      "narration": "A typical modern full-size fridge draws around 150 watts while its compressor is running, cycling on about 35 percent of the time—averaging roughly 53 watts. Add about 15 watts for the power station's AC inverter staying awake, and your real load is around 68 watts. Remember, AC conversion loses roughly 15 percent, so a 1,024 watt hour station delivers about 870 usable watt hours."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Battery Capacity Comparison (Official Wh)",
+      "metric": "capacity_wh",
+      "unit": "Wh",
+      "highlight_max": true,
+      "narration": "Divide usable capacity by that 68-watt load, and here is what you actually get: a one-kilowatt station like the EcoFlow DELTA 3 Plus, Anker SOLIX C1000, or Bluetti AC180 runs a full-size fridge for roughly 12 to 15 hours—enough to survive an overnight outage. To clear a full 24 to 26 hours without solar, you need a two-kilowatt unit like the 2,048 watt hour Bluetti AC200L."
+    },
+    {
+      "type": "verdict",
+      "heading": "3 Tips to Stretch Blackout Fridge Runtime",
+      "bullets": [
+        "Keep the fridge door shut—opening it spikes compressor duty cycle",
+        "Pair a 1,000Wh station with a 200W-400W folding solar panel for multi-day outages",
+        "Unplug Wi-Fi routers or extra AC loads overnight if battery drops below 30%",
+        "Enter your fridge's exact wattage in our free runtime calculator below"
+      ],
+      "narration": "To stretch your runtime during a blackout, keep the fridge door closed, and consider pairing a one-kilowatt unit with a 200 to 400 watt solar panel so daylight tops it back up. Plug your exact fridge wattage into our free blackout runtime calculator linked in the description."
+    }
+  ]
+}

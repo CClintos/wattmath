@@ -1,0 +1,51 @@
+{
+  "slug": "09_starlink_mini_battery_guide",
+  "title": "Starlink Mini Battery Size Calculator (2026): Best Portable Power Station",
+  "thumbnail_headline": "STARLINK MINI",
+  "thumbnail_sub": "EXACT BATTERY SIZE",
+  "calculator_url": "https://cclintos.github.io/wattmath/starlink-fridge-calculator/",
+  "station_ids": [
+    "ecoflow-river-3-plus",
+    "ecoflow-delta-3-plus",
+    "jackery-explorer-1000-v2",
+    "bluetti-ac180"
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "heading": "Starlink Mini Off-Grid Battery Sizing Guide",
+      "subheading": "How Many Hours Does Each Portable Power Station Actually Give You?",
+      "narration": "Starlink Mini changed off-grid internet because it runs directly on DC power at roughly 25 watts average—less than half the power of a Standard Gen 3 dish. Here is the exact runtime math across four popular portable power stations."
+    },
+    {
+      "type": "verdict",
+      "heading": "Starlink Mini Real Power Budget (DC 92% Efficiency)",
+      "bullets": [
+        "Starlink Mini average DC draw: ~25W (skip the AC inverter to save ~15%)",
+        "8-hour remote workday = ~200 Wh per day",
+        "24 hours continuous = ~600 Wh per day",
+        "EcoFlow RIVER 3 Plus (286 Wh): ~10.5 hours | 1kWh station: ~38-42 hours"
+      ],
+      "narration": "Running Starlink Mini on USB-C or 12-volt DC skips the AC inverter and keeps efficiency near 92 percent. At 25 watts average, an 8-hour remote workday uses only 200 watt hours. That means a compact 286 watt hour EcoFlow RIVER 3 Plus covers a full workday at just 4.7 kilograms, while a one-kilowatt unit gives you roughly 38 to 42 continuous hours—or four to five full workdays."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Carry Weight Comparison for Mobile Work (kg)",
+      "metric": "weight_kg",
+      "unit": "kg",
+      "highlight_max": false,
+      "narration": "If you are working out of a vehicle or backpack camp, weight is the deciding factor. EcoFlow RIVER 3 Plus weighs just 4.7 kilograms for single-day trips. For a full week off-grid without solar, Jackery Explorer 1000 v2 gives you over a kilowatt hour at just 10.8 kilograms, followed by EcoFlow DELTA 3 Plus at 12.5 kilograms."
+    },
+    {
+      "type": "verdict",
+      "heading": "Best Match by Trip Length",
+      "bullets": [
+        "1 Workday (8 hrs) -> EcoFlow RIVER 3 Plus (286 Wh, 4.7 kg)",
+        "4-5 Workdays (no solar) -> Jackery 1000 v2 (10.8 kg) or DELTA 3 Plus (12.5 kg)",
+        "Starlink Mini + 12V Fridge -> 1kWh station + 200W solar panel",
+        "Test your exact hours in our free Starlink calculator linked below"
+      ],
+      "narration": "Use our free interactive Starlink battery calculator linked in the description to plug in your exact daily work hours and see whether a compact 300-watt-hour unit or a 1,000-watt-hour station fits your trip."
+    }
+  ]
+}

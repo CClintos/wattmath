@@ -232,15 +232,15 @@ def write_youtube_metadata(scenario: dict, stations: list[dict], out_txt: Path):
         f"TITLE:\n{scenario['title']}\n",
         "DESCRIPTION:",
         f"Run your own exact appliance runtime, solar recharge, and cost-per-Wh math here:\n{scenario['calculator_url']}\n",
-        "Models compared in this breakdown (official manufacturer specs):",
+        "Check Live Prices (Amazon AU):",
     ]
     for s in stations:
         lines.append(
-            f"- {s['brand']} {s['model']}: {s['capacity_wh']}Wh | {s['ac_output_w']}W AC | {s['max_solar_w']}W Max Solar | {s['weight_kg']}kg"
+            f"- {s['brand']} {s['model']} ({s['capacity_wh']}Wh | {s['ac_output_w']}W AC | {s['max_solar_w']}W Solar): {s['affiliate_au']}"
         )
     lines.extend([
         "",
-        "Affiliate Disclosure: Links on our calculator site may earn a commission at no extra cost to you. As an Amazon Associate, we earn from qualifying purchases.",
+        "Affiliate Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.",
     ])
     out_txt.write_text("\n".join(lines), encoding="utf-8")
 

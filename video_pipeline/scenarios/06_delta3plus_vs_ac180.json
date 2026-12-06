@@ -1,0 +1,54 @@
+{
+  "slug": "06_delta3plus_vs_ac180",
+  "title": "EcoFlow Delta 3 Plus vs Bluetti AC180 (2026): Exact Solar, Weight & Battery Math",
+  "thumbnail_headline": "DELTA 3+ vs AC180",
+  "thumbnail_sub": "SOLAR vs CAPACITY",
+  "calculator_url": "https://cclintos.github.io/wattmath/cost-per-wh-comparison/",
+  "station_ids": [
+    "ecoflow-delta-3-plus",
+    "bluetti-ac180"
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "heading": "EcoFlow DELTA 3 Plus vs Bluetti AC180",
+      "subheading": "Head-to-Head Spec, Solar Input, Cycle Life & Weight Breakdown",
+      "narration": "EcoFlow DELTA 3 Plus and Bluetti AC180 are two of the most searched one-kilowatt portable power stations in Australia and the US. On paper they both deliver 1,800 watts of continuous AC power with LiFePO4 batteries, but four real numbers separate them. Let's look at the exact math."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Stored Battery Capacity (Official Wh)",
+      "metric": "capacity_wh",
+      "unit": "Wh",
+      "highlight_max": true,
+      "narration": "Round one goes to Bluetti AC180 with 1,152 watt hours versus 1,024 watt hours on the EcoFlow DELTA 3 Plus. That is 128 extra watt hours—roughly 12.5 percent more runtime before you need to recharge. On a 45-watt camp fridge cycling at forty percent, that extra storage adds about six extra hours off-grid."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Maximum Solar Input (Official MPPT Cap)",
+      "metric": "max_solar_w",
+      "unit": "W",
+      "highlight_max": true,
+      "narration": "Round two is a blowout for EcoFlow. The DELTA 3 Plus accepts up to 1,000 watts of solar across dual 500-watt ports, literally double the Bluetti AC180's 500-watt solar ceiling. If you want fast midday solar top-ups with 600 to 800 watts of panels, EcoFlow recharges in nearly half the sun hours."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Carry Weight Comparison (kg — Lower Is Better)",
+      "metric": "weight_kg",
+      "unit": "kg",
+      "highlight_max": false,
+      "narration": "Round three is portability. EcoFlow DELTA 3 Plus weighs 12.5 kilograms, while Bluetti AC180 weighs 16 kilograms—a 3.5-kilogram difference every time you lift it into a 4WD or caravan. EcoFlow also edges ahead on rated cycle life at 4,000 cycles to 80 percent versus 3,500 plus cycles on the Bluetti."
+    },
+    {
+      "type": "verdict",
+      "heading": "Final Verdict: DELTA 3 Plus vs AC180",
+      "bullets": [
+        "Pick Bluetti AC180 if you want max raw storage (1,152 Wh) and lower street price",
+        "Pick EcoFlow DELTA 3 Plus if you want 1,000W solar input & lighter 12.5 kg carry",
+        "Both output 1,800W continuous AC with long-life LiFePO4 cells",
+        "Compare live Cost-per-Wh & runtime in our free calculator linked below"
+      ],
+      "narration": "Bottom line: pick Bluetti AC180 if you want the most raw watt hours per dollar and don't mind 16 kilograms. Pick EcoFlow DELTA 3 Plus if you want double the solar input speed and a noticeably lighter 12.5-kilogram build. Test your own appliances and live sale prices in our free interactive calculator linked in the description."
+    }
+  ]
+}

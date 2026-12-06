@@ -1,0 +1,54 @@
+{
+  "slug": "07_anker_c1000_vs_jackery_1000v2",
+  "title": "Anker SOLIX C1000 vs Jackery Explorer 1000 v2 (2026): Exact Spec & Weight Math",
+  "thumbnail_headline": "C1000 vs 1000 v2",
+  "thumbnail_sub": "POWER vs WEIGHT",
+  "calculator_url": "https://cclintos.github.io/wattmath/cost-per-wh-comparison/",
+  "station_ids": [
+    "anker-solix-c1000",
+    "jackery-explorer-1000-v2"
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "heading": "Anker SOLIX C1000 vs Jackery Explorer 1000 v2",
+      "subheading": "Inverter Output, Solar Input, Weight & Cycle Life Compared",
+      "narration": "Anker SOLIX C1000 and Jackery Explorer 1000 v2 sit within fourteen watt hours of each other in battery size, yet they are built for two different buyers. Let's break down the exact numbers from their official datasheets."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Continuous AC Output (Watts)",
+      "metric": "ac_output_w",
+      "unit": "W",
+      "highlight_max": true,
+      "narration": "First, continuous AC inverter output. Anker SOLIX C1000 delivers 1,800 watts continuous, compared to 1,500 watts on the Jackery Explorer 1000 v2. That extra 300 watts matters if you plan to run high-draw kitchen gear like an electric kettle, induction cooktop, or air fryer without tripping overload protection."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Maximum Solar Input (Official MPPT Cap)",
+      "metric": "max_solar_w",
+      "unit": "W",
+      "highlight_max": true,
+      "narration": "Second, solar recharging speed. Anker SOLIX C1000 accepts up to 600 watts of solar input—fifty percent more than the Jackery Explorer 1000 v2's 400-watt dual-port limit. For multi-day camping with 400 to 600 watts of portable panels, the Anker gets back to 100 percent noticeably faster."
+    },
+    {
+      "type": "bar_metric",
+      "heading": "Carry Weight Comparison (kg — Lower Is Better)",
+      "metric": "weight_kg",
+      "unit": "kg",
+      "highlight_max": false,
+      "narration": "Where Jackery fights back is portability. At just 10.8 kilograms, the Jackery Explorer 1000 v2 is more than two kilograms lighter than the 12.9-kilogram Anker SOLIX C1000—making it one of the easiest one-kilowatt LiFePO4 stations to carry with one hand."
+    },
+    {
+      "type": "verdict",
+      "heading": "Which One Should You Buy?",
+      "bullets": [
+        "Pick Anker SOLIX C1000 for 1,800W AC output & 600W solar input",
+        "Pick Jackery Explorer 1000 v2 for ultra-light 10.8 kg portability",
+        "Battery size is virtually tied (1,056 Wh vs 1,070 Wh)",
+        "Run your own appliance runtime in our free calculator linked below"
+      ],
+      "narration": "So the choice is simple: buy the Anker SOLIX C1000 if you want stronger 1,800-watt AC output and faster 600-watt solar charging. Buy the Jackery Explorer 1000 v2 if light carry weight at 10.8 kilograms is your top priority. Check both live prices and run your exact load in our free calculator linked in the description."
+    }
+  ]
+}
