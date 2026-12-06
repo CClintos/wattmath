@@ -1,6 +1,6 @@
 {
-  "last_verified": "2026-12-04",
-  "note": "Official hardware specs verified from manufacturer datasheets. Live Amazon AU affiliate links active (Store ID: wattmath-22).",
+  "last_verified": "2026-12-06",
+  "note": "Official hardware specs verified from manufacturer datasheets. Live geo-targeted Amazon AU (wattmath-22) and Amazon US (wattmath08-20) affiliate links active.",
   "stations": [
     {
       "id": "ecoflow-river-3-plus",
@@ -20,7 +20,7 @@
       "est_price_aud": 499,
       "est_price_usd": 299,
       "affiliate_au": "https://www.amazon.com.au/s?k=EcoFlow+RIVER+3+Plus&tag=wattmath-22",
-      "affiliate_us": "https://www.amazon.com/s?k=EcoFlow+RIVER+3+Plus"
+      "affiliate_us": "https://www.amazon.com/s?k=EcoFlow+RIVER+3+Plus&tag=wattmath08-20"
     },
     {
       "id": "ecoflow-delta-3-plus",
@@ -40,7 +40,7 @@
       "est_price_aud": 1499,
       "est_price_usd": 899,
       "affiliate_au": "https://www.amazon.com.au/s?k=EcoFlow+DELTA+3+Plus&tag=wattmath-22",
-      "affiliate_us": "https://www.amazon.com/s?k=EcoFlow+DELTA+3+Plus"
+      "affiliate_us": "https://www.amazon.com/s?k=EcoFlow+DELTA+3+Plus&tag=wattmath08-20"
     },
     {
       "id": "bluetti-ac180",
@@ -60,7 +60,7 @@
       "est_price_aud": 1299,
       "est_price_usd": 699,
       "affiliate_au": "https://www.amazon.com.au/s?k=BLUETTI+AC180&tag=wattmath-22",
-      "affiliate_us": "https://www.amazon.com/s?k=BLUETTI+AC180"
+      "affiliate_us": "https://www.amazon.com/s?k=BLUETTI+AC180&tag=wattmath08-20"
     },
     {
       "id": "anker-solix-c1000",
@@ -80,7 +80,7 @@
       "est_price_aud": 1399,
       "est_price_usd": 799,
       "affiliate_au": "https://www.amazon.com.au/s?k=Anker+SOLIX+C1000&tag=wattmath-22",
-      "affiliate_us": "https://www.amazon.com/s?k=Anker+SOLIX+C1000"
+      "affiliate_us": "https://www.amazon.com/s?k=Anker+SOLIX+C1000&tag=wattmath08-20"
     },
     {
       "id": "jackery-explorer-1000-v2",
@@ -100,7 +100,7 @@
       "est_price_aud": 1399,
       "est_price_usd": 799,
       "affiliate_au": "https://www.amazon.com.au/s?k=Jackery+Explorer+1000+v2&tag=wattmath-22",
-      "affiliate_us": "https://www.amazon.com/s?k=Jackery+Explorer+1000+v2"
+      "affiliate_us": "https://www.amazon.com/s?k=Jackery+Explorer+1000+v2&tag=wattmath08-20"
     },
     {
       "id": "bluetti-ac200l",
@@ -120,7 +120,7 @@
       "est_price_aud": 2499,
       "est_price_usd": 1599,
       "affiliate_au": "https://www.amazon.com.au/s?k=BLUETTI+AC200L&tag=wattmath-22",
-      "affiliate_us": "https://www.amazon.com/s?k=BLUETTI+AC200L"
+      "affiliate_us": "https://www.amazon.com/s?k=BLUETTI+AC200L&tag=wattmath08-20"
     }
   ]
 }
